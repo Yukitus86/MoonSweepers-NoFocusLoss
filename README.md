@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/logo.jpg" alt="NoFocusLoss logo" width="160">
+<img src="assets/banner.png" alt="NoFocusLoss: Keep Driving While Alt-Tabbed" width="100%">
 
-# NoFocusLoss
-
-**Keep driving while you alt-tab: a Moon Sweepers mod**
+**A Moon Sweepers mod: your vehicle keeps driving while you alt-tab**
 
 [![release](https://img.shields.io/github/v/release/Yukitus86/MoonSweepers-NoFocusLoss?label=release&color=007ec6)](https://github.com/Yukitus86/MoonSweepers-NoFocusLoss/releases/latest)
 [![downloads](https://img.shields.io/github/downloads/Yukitus86/MoonSweepers-NoFocusLoss/total?label=downloads&color=4c1)](https://github.com/Yukitus86/MoonSweepers-NoFocusLoss/releases)

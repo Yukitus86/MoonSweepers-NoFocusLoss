@@ -10,4 +10,5 @@ dist/
 *.log
 .vs/
 steam-guide.txt
+nexus-page.txt
 notes.md
