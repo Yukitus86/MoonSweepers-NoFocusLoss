@@ -4,11 +4,10 @@
 
 **A Moon Sweepers mod: your vehicle keeps driving while you alt-tab**
 
-[![release](https://img.shields.io/github/v/release/Yukitus86/MoonSweepers-NoFocusLoss?label=release&color=007ec6)](https://github.com/Yukitus86/MoonSweepers-NoFocusLoss/releases/latest)
-[![downloads](https://img.shields.io/github/downloads/Yukitus86/MoonSweepers-NoFocusLoss/total?label=downloads&color=4c1)](https://github.com/Yukitus86/MoonSweepers-NoFocusLoss/releases)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-0078d6)](#compatibility)
-[![Linux x64](https://img.shields.io/badge/Linux%20x64-untested-9f9f9f)](#linux--steam-deck-proton)
-[![license](https://img.shields.io/github/license/Yukitus86/MoonSweepers-NoFocusLoss?label=license&color=4c1)](LICENSE)
+[![Latest release](https://badgen.net/github/tag/Yukitus86/MoonSweepers-NoFocusLoss?label=release&color=blue)](../../releases/latest)
+[![Downloads](https://badgen.net/github/assets-dl/Yukitus86/MoonSweepers-NoFocusLoss/total)](../../releases)
+![Windows x64](https://img.shields.io/badge/Windows-x64-0078D6)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 [**Download**](https://github.com/Yukitus86/MoonSweepers-NoFocusLoss/releases/latest) ·
 [Installation](#installation) ·
